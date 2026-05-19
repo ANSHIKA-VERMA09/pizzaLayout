@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Quattrocento:wght@400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+     margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+#navbar {
+    background-color: black !important;
+}
+
+.entireContainerDiv {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* HERO SECTION */
+
+.mainSection {
+    width: 100%;
+    height: 90vh;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGl6emElMjBsYW5kc2NhcGUlMjB3aXRoJTIwYmxhY2t8ZW58MHx8MHx8fDA%3D");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+/* TEXT CONTENT */
+
+.content {
+    width: 40%;
+    color: white;
+}
+
+.content h1 {
+    font-size: 72px;
+    line-height: 1.1;
+    font-family: Georgia, serif;
+    margin-bottom: 30px;
+}
+
+.content p {
+    font-size: 22px;
+    line-height: 1.7;
+    width: 80%;
+}
+
+/* RED LINE */
+
+.line {
+    width: 300px;
+    height: 8px;
+    background: #e74c3c;
+    margin-bottom: 30px;
+}
+
+.aboutSection {
+    background-color: black;
+    color: white;
+}
+
+.aboutContent {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    margin-left: 50px;
+    line-height: 2;
+}
+
+.aboutContent img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.aboutContent p {
+    padding: 20px;
+}
+
+.line-heading {
+    width: 300px;
+    height: 8px;
+    background: #e74c3c;
+    margin: auto;
+    margin-top: 0px;
+}
+
+.line-para {
+
+    width: 400px;
+    height: 5px;
+    background: #e74c3c;
+    margin-bottom: 2px;
+}
+
+.Menu-section {
+    background-color: black;
+    color: white;
+    padding: 25%;
+}
+
+.text {
+    padding: 20px;
+}
+
+.Menu-section p {
+    color: white;
+    font-size: 22px;
+    line-height: 1.3;
+    letter-spacing: 3px;
+    font-family: sans-serif;
+    padding: 8px;
+}
+
+.carasoul {
+    background-color: black;
+    color: white;
+    font-family: 'Quattrocento', serif;
+    padding: 2px;
+
+
+}
+
+.carousel-item img {
+    width: 75% !important;
+    margin: auto;
+    height: 500px;
+    padding: 2px;
+}
+.gallery{
+    background-color: black;
+    color: white;
+    font-family: 'Quattrocento', serif;
+    width: 100% !important;
+    padding: 10px;
+}  
+.find-us{
+    background-color: black;
+    font-family: 'Quattrocento', serif;
+}
+
+.find-text{
+    font-size: 22px;
+    line-height: 2;
+    letter-spacing: 2px;
+}
+
+.footer-section{
+    background-color: black;
+    font-family: 'Quattrocento', serif;
+}
